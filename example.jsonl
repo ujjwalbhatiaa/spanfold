@@ -1,0 +1,3 @@
+{"id":"request","start_ns":0,"end_ns":100}
+{"id":"read","parent":"request","start_ns":10,"end_ns":60}
+{"id":"parse","parent":"request","start_ns":40,"end_ns":80}
